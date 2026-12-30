@@ -1,28 +1,35 @@
-# Hi, I'm Pascal Chidozie
+# Pascal Chidozie
 
-Full-Stack Software Engineer based in **Abuja, Nigeria** (B.Sc. Computer Science, Nile University of Nigeria). I build responsive web interfaces with **Next.js, React, and TypeScript**, and modular backend services with **Python, FastAPI, and PostgreSQL**.
-
----
-
-### Featured Projects
-
-| Project | Stack | Description | Links |
-|---|---|---|---|
-| **Paradigm Stack Assistant** | Next.js, TypeScript, Python, FastAPI, Neon Postgres | Full-stack AI assistant with streaming replies, PDF document ingestion & full-text search, session auth, and multi-model support. | [Repo](https://github.com/TheTarnished1/Paradigm.ci) · [Live](https://paradigm-ci.vercel.app) |
-| **Oris Study App** | React, Vite, Python, FastAPI, LangChain, Groq | AI study workspace with automated PDF text extraction and structured course-management actions (`ADD_COURSE` / `REMOVE_COURSE`). | [Frontend](https://github.com/TheTarnished1/paradigm-frontend) · [Backend](https://github.com/TheTarnished1/Paradigm-backend) · [Live](https://paradigm-frontend.vercel.app) |
-| **Veechelz Nigeria Limited** | Next.js, Tailwind CSS, REST APIs | Production web platform and responsive storefront built for client delivery. | [Live Site](https://www.veechelz.com.ng) |
+**Founder & Design Engineer — Monolith UI**  
+Designing in Figma and shipping production Next.js, React, TypeScript, and Tailwind CSS frontends in 7 days.  
+Based in Abuja, Nigeria · Open to global remote design-engineering contracts & retainers.
 
 ---
 
-### Tech Stack
+### Selected Work
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, HTML/CSS
-- **Backend & Data:** Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL (Neon), SQLite, REST APIs, Streaming, PDF Parsing (`pypdf`)
-- **AI & Tooling:** LangChain, Groq, OpenRouter, Git, GitHub Actions, Vercel, Render
+- **[Paradigm Stack Assistant](https://paradigm-ci.vercel.app)** — Dark-mode React & TypeScript AI web application with real-time WebSocket streaming and reusable component architecture.
+- **[Veechelz Nigeria Limited](https://www.veechelz.com.ng)** — Commercial digital showroom built end-to-end from Figma to production Next.js & Tailwind CSS for an Abuja window-blinds and acoustic paneling brand.
+- **[Oris Study App](https://paradigm-frontend.vercel.app)** — Interactive AI study workspace frontend built with Next.js, React, and TypeScript.
+- **Open Source:** Merged TypeScript contribution to [dreamshiftdev/dreamshift#7547](https://github.com/dreamshiftdev/dreamshift/pull/7547).
 
 ---
 
-### Get in Touch
+### Core Stack
 
-- **Email:** [pascalchidozie986@gmail.com](mailto:pascalchidozie986@gmail.com)
-- Open to **Full-Stack**, **Frontend**, and **Backend** engineering roles.
+- **Frontend:** Next.js, React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS
+- **UI/UX & Design:** Figma, Component Systems, Responsive Layouts, Prototyping, Typography & Illustration
+- **Delivery:** Vercel, Render, Docker, Git/GitHub, REST APIs, WebSockets
+
+---
+
+### Certifications
+
+- **Building RAG Agents with LLMs** — NVIDIA Deep Learning Institute (DLI), Dec 2026
+
+---
+
+### Work With Monolith UI
+
+- **Email:** pascalchidozie986@gmail.com
+- **Offer:** Figma design + production Next.js frontend shipped in 7 days, or monthly design-engineering retainers.
